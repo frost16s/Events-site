@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Деталі події</title>
+    <link rel="stylesheet" href="https://jsdelivr.net">
+</head>
+<body class="container mt-5">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+            <h3>Подія: {{ event.title }}</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>ID в базі:</strong> {{ event.id }}</p>
+            <p><strong>Час події:</strong> {{ event.when_happened }}</p>
+            <p><strong>Опис:</strong> {{ event.description }}</p>
+            <hr>
+            <a href="/" class="btn btn-secondary">Назад до списку</a>
+        </div>
+    </div>
+</body>
+</html>
